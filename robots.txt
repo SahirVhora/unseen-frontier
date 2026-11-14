@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unseen-frontier.github.io/sitemap.xml
+Sitemap: https://sahirvhora.github.io/unseen-frontier/sitemap.xml

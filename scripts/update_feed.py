@@ -269,7 +269,7 @@ def load_existing_curated() -> dict:
 
 
 def write_sitemap(items: list[dict], today: str) -> None:
-    base_url = "https://unseen-frontier.github.io/"
+    base_url = "https://sahirvhora.github.io/unseen-frontier/"
     urls = [
         f"""  <url>
     <loc>{base_url}</loc>
@@ -299,7 +299,7 @@ def write_sitemap(items: list[dict], today: str) -> None:
 
 
 def write_rss(items: list[dict], today_rfc: str) -> None:
-    base_url = "https://unseen-frontier.github.io/"
+    base_url = "https://sahirvhora.github.io/unseen-frontier/"
     rss_items = []
     for item in items[:20]:
         link = f"{base_url}#signal={urllib.parse.quote(item['id'])}"

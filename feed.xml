@@ -2,89 +2,89 @@
 <rss version="2.0">
   <channel>
     <title>Unseen Frontier — AI &amp; Science Signal Observatory</title>
-    <link>https://unseen-frontier.github.io/</link>
+    <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Sat, 14 Nov 2026 19:13:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 14 Nov 2026 19:38:41 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
-      <link>https://unseen-frontier.github.io/#signal=evo2-pangenomic-grammar</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
       <guid isPermaLink="false">evo2-pangenomic-grammar</guid>
       <description>While headlines focus on protein folding, pan-genomic DNA models trained on trillions of base pairs across microbes, plants, and animals can now predict disease-causing mutations in non-coding &#x27;junk&#x27; DNA and design functional synthetic regulatory circuits from scratch.</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
       <title>100% Probability &#x27;Impossible&#x27; Quantum Jumps Captured in Graphene</title>
-      <link>https://unseen-frontier.github.io/#signal=landau-zener-graphene</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=landau-zener-graphene</link>
       <guid isPermaLink="false">landau-zener-graphene</guid>
       <description>Physicists observed electrons in graphene executing direct Landau-Zener-Majorana transitions across forbidden energy bands with ~100% probability when driven by sculpted light pulses, opening a path to petahertz light-wave electronics.</description>
       <category>Quantum &amp; Physics</category>
     </item>
     <item>
       <title>The &#x27;Attention Exhaustion&#x27; Paradox: Stronger AI Breakthroughs Hasten Idea Depletion</title>
-      <link>https://unseen-frontier.github.io/#signal=attention-exhaustion-paradox</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=attention-exhaustion-paradox</link>
       <guid isPermaLink="false">attention-exhaustion-paradox</guid>
       <description>Empirical analysis of millions of papers shows that each blockbuster AI paradigm triggers a massive mid-career migration into that single paradigm, causing collective scientific attention to narrow and accelerating diminishing returns.</description>
       <category>Meta-Science</category>
     </item>
     <item>
       <title>Physics-Informed &#x27;DuctGPT&#x27; Screens Extreme Aerospace Alloys Without Hallucinations</title>
-      <link>https://unseen-frontier.github.io/#signal=ductgpt-physics-alloys</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=ductgpt-physics-alloys</link>
       <guid isPermaLink="false">ductgpt-physics-alloys</guid>
       <description>By embedding thermodynamic and dislocation-mechanics constraints directly into compact transformers, researchers can rapidly screen refractory multi-principal element alloys for both ultra-high-temperature strength and ductility.</description>
       <category>Materials &amp; Energy</category>
     </item>
     <item>
       <title>Sparse Autoencoders &amp; Attribution Graphs Expose Hidden Reasoning Circuits Inside Models</title>
-      <link>https://unseen-frontier.github.io/#signal=sae-circuit-mapping</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=sae-circuit-mapping</link>
       <guid isPermaLink="false">sae-circuit-mapping</guid>
       <description>Using sparse dictionary learning and transcoders, researchers can now isolate millions of monosemantic features and trace causal &#x27;circuit graphs&#x27; showing how models plan ahead, translate between languages, or suppress uncertainty.</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
       <title>Self-Driving Labs Close the Loop Between AI Crystal Prediction and Physical Crucibles</title>
-      <link>https://unseen-frontier.github.io/#signal=closed-loop-robotic-synthesis</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=closed-loop-robotic-synthesis</link>
       <guid isPermaLink="false">closed-loop-robotic-synthesis</guid>
       <description>Next-gen autonomous labs pair Bayesian active-learning planners with robotic powder-dosing, furnace firing, and automated X-ray diffraction—learning from *failed* reactions to discover viable synthesis recipes in days.</description>
       <category>Materials &amp; Energy</category>
     </item>
     <item>
       <title>Interface Passivation Pushes Tandem Perovskite-Silicon Solar Past 34% Efficiency</title>
-      <link>https://unseen-frontier.github.io/#signal=tandem-perovskite-34</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=tandem-perovskite-34</link>
       <guid isPermaLink="false">tandem-perovskite-34</guid>
       <description>By passivating grain-boundary defects with trace rubidium/cesium and molecular bridges, tandem perovskite-silicon cells crossed 34% efficiency while passing accelerated damp-heat stability tests.</description>
       <category>Materials &amp; Energy</category>
     </item>
     <item>
       <title>Cryo-EM + AI Maps the Atomic Stitching Mechanism Behind Cancer Cell Migration</title>
-      <link>https://unseen-frontier.github.io/#signal=fascin-actin-atomic-map</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=fascin-actin-atomic-map</link>
       <guid isPermaLink="false">fascin-actin-atomic-map</guid>
       <description>Researchers combined AI-assisted cryo-EM reconstruction with molecular dynamics to resolve how the protein fascin crosslinks actin filaments into bundles that let cells crawl—and metastasize.</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
       <title>Neuro-Symbolic Lean 4 Provers Turn AI From &#x27;Plausible Guesser&#x27; to 100% Verified Math</title>
-      <link>https://unseen-frontier.github.io/#signal=lean4-formal-math-provers</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=lean4-formal-math-provers</link>
       <guid isPermaLink="false">lean4-formal-math-provers</guid>
       <description>Instead of trusting an LLM&#x27;s natural-language math, specialized provers emit step-by-step Lean 4 tactics checked by a deterministic kernel—if it compiles, the proof is mathematically airtight.</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
       <title>The Quiet Triumph of &#x27;Tiny, Narrow&#x27; Science Models Over Trillion-Parameter LLMs</title>
-      <link>https://unseen-frontier.github.io/#signal=tiny-specialized-science-models</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=tiny-specialized-science-models</link>
       <guid isPermaLink="false">tiny-specialized-science-models</guid>
       <description>Empirical surveys show scientists use general LLMs for writing and coding &#x27;glue work,&#x27; while compact, equivariant neural operators and graph networks do the actual heavy scientific discovery at a fraction of the compute.</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
       <title>Living Cortical Organoids on Microelectrode Arrays Learn Closed-Loop Control Tasks</title>
-      <link>https://unseen-frontier.github.io/#signal=organoid-biocomputing-plasticity</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=organoid-biocomputing-plasticity</link>
       <guid isPermaLink="false">organoid-biocomputing-plasticity</guid>
       <description>By coupling human-derived neural organoids to high-density CMOS microelectrode arrays with real-time sensory feedback, researchers demonstrate rapid, ultra-low-energy adaptive learning driven by free-energy minimization.</description>
       <category>Neuro &amp; Biocomputing</category>
     </item>
     <item>
       <title>Reversible, Programmable RNA Editing Quietly Sidesteps Permanent DNA Risks</title>
-      <link>https://unseen-frontier.github.io/#signal=programmable-rna-editing-beyond-crispr</link>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=programmable-rna-editing-beyond-crispr</link>
       <guid isPermaLink="false">programmable-rna-editing-beyond-crispr</guid>
       <description>AI-designed guide RNAs now recruit a cell&#x27;s own ADAR enzymes to fix disease mutations in RNA transcripts without introducing foreign bacterial proteins or making irreversible DNA edits.</description>
       <category>Bio &amp; Genomics</category>
