@@ -4,7 +4,7 @@
     <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Sat, 14 Nov 2026 19:46:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 14 Nov 2026 19:50:48 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
@@ -88,6 +88,62 @@
       <guid isPermaLink="false">programmable-rna-editing-beyond-crispr</guid>
       <description>AI-designed guide RNAs now recruit a cell&#x27;s own ADAR enzymes to fix disease mutations in RNA transcripts without introducing foreign bacterial proteins or making irreversible DNA edits.</description>
       <category>Bio &amp; Genomics</category>
+    </item>
+    <item>
+      <title>Understanding the Inner Workings of a State-Space Foundation Model for Limit Order Books</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-understanding-the-inner-workings-of-a-state-spac</link>
+      <guid isPermaLink="false">daily-ai-understanding-the-inner-workings-of-a-state-spac</guid>
+      <description>Autoregressive foundation models offer state-of-the-art capabilities to simulate the market by generating the message flow of limit order books (LOBs). Yet, without understanding their inner workings, research directions are hard to narrow and practical use in real-world trading environments remains uncertain. This study therefore asks what these models actually learn about mar...</description>
+      <category>AI &amp; Interpretability</category>
+    </item>
+    <item>
+      <title>Mapping Feature Drift: Cross-Layer Correspondence and Polysemanticity in Qwen2.5-3b</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-mapping-feature-drift-cross-layer-correspondence</link>
+      <guid isPermaLink="false">daily-ai-mapping-feature-drift-cross-layer-correspondence</guid>
+      <description>Abstract Sparse Autoencoders (SAEs) have emerged as an important tool in mechanistic interpretability, enabling the decomposition of internal activations in large language models (LLMs) into sparse, interpretable feature representations. Despite recent advances in SAE-based analysis, understanding how these features are organized across transformer layers and how individual fea...</description>
+      <category>AI &amp; Interpretability</category>
+    </item>
+    <item>
+      <title>Unbundling Multimodal Vision Encoding</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-unbundling-multimodal-vision-encoding</link>
+      <guid isPermaLink="false">arxiv-ai-unbundling-multimodal-vision-encoding</guid>
+      <description>How multimodal language models should encode visual input remains up for debate. Most models use a pretrained vision encoder, while some recent recipes train the encoder from scratch with the language model or remove it entirely. Vision encoders bundle together three design choices: a visual prior from upstream pretraining, dedicated vision capacity, and pre-fusion placement of...</description>
+      <category>AI &amp; Interpretability</category>
+    </item>
+    <item>
+      <title>Development and characterization of a larp7 knockout zebrafish model for alazami syndrome</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-development-and-characterization-of-a-larp7-knoc</link>
+      <guid isPermaLink="false">daily-bio-development-and-characterization-of-a-larp7-knoc</guid>
+      <description>Alazami syndrome (AS) is a rare autosomal recessive disorder characterized by severe growth restriction, significantly impaired intellectual development, microcephaly, and distinctive facial features, caused by biallelic pathogenic variants in the LARP7 gene. However, the phenotype remains poorly defined due to the limited number of reported cases and the impact of its defects ...</description>
+      <category>Bio &amp; Genomics</category>
+    </item>
+    <item>
+      <title>Prediction of lncRNA-protein interacting pairs using LLM embeddings based on evolutionary information</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-prediction-of-lncrna-protein-interacting-pairs-u</link>
+      <guid isPermaLink="false">daily-bio-prediction-of-lncrna-protein-interacting-pairs-u</guid>
+      <description>Interactions of long non-coding RNAs (lncRNAs) with proteins is responsible for numerous cellular processes, including transcriptional regulation, chromatin remodeling, cell differentiation, and intracellular signaling. Several computational methods have been developed for predicting lncRNA–protein interaction (LPI) pairs; however, many existing approaches were developed using ...</description>
+      <category>Bio &amp; Genomics</category>
+    </item>
+    <item>
+      <title>MutAtlas: A PDB-Wide Energy-Guided Atlas of Protein Mutation Effects</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-mutatlas-a-pdb-wide-energy-guided-atlas-of-prote</link>
+      <guid isPermaLink="false">arxiv-bio-mutatlas-a-pdb-wide-energy-guided-atlas-of-prote</guid>
+      <description>Protein mutation effect prediction is fundamental to protein engineering and disease variant interpretation, yet experimentally measured mutation data remain accurate but extremely sparse. To provide scalable supplementary mutation signals, we construct a PDB-wide mutation augmentation dataset that exhaustively enumerates single-site substitutions on experimentally resolved pro...</description>
+      <category>Bio &amp; Genomics</category>
+    </item>
+    <item>
+      <title>High-harmonic generation during ultrafast melting of a Mott insulating state</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-high-harmonic-generation-during-ultrafast-meltin</link>
+      <guid isPermaLink="false">daily-physics-high-harmonic-generation-during-ultrafast-meltin</guid>
+      <description>Abstract Solids in an intense laser field show high-harmonic generation (HHG), which can provide information on carrier dynamics and band structures in weakly correlated systems. In strongly correlated systems, a laser field can induce a transition between the various electronic phases formed by the entanglement of charge, spin, and orbital degrees of freedom via carrier genera...</description>
+      <category>Quantum &amp; Physics</category>
+    </item>
+    <item>
+      <title>Electron-phonon coupling and electronic transport at the moiré scale in twisted bilayer graphene</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-electron-phonon-coupling-and-electronic-transpor</link>
+      <guid isPermaLink="false">daily-physics-electron-phonon-coupling-and-electronic-transpor</guid>
+      <description>Abstract First-principles calculations can accurately describe electron-phonon (e-ph) interactions and electronic transport in a wide range of materials, but are currently limited to unit cells with up to ~100 atoms due to computational cost. Here, we develop an atomistic electronic potential with Holstein- and Peierls-like terms for modeling e-ph interactions and phonon-limite...</description>
+      <category>Quantum &amp; Physics</category>
     </item>
   </channel>
 </rss>

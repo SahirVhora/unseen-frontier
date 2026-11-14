@@ -545,7 +545,7 @@ window.FRONTIER_DATA = {
       "metrics": {
         "impact": "Frontier AI & Interpretability preprint",
         "timeline": "Submitted 2026-11",
-        "bottleneck": "Preprint stage — pending peer review"
+        "bottleneck": "Preprint stage, pending peer review"
       }
     },
     {
@@ -641,7 +641,7 @@ window.FRONTIER_DATA = {
       "metrics": {
         "impact": "Frontier Bio & Genomics preprint",
         "timeline": "Submitted 2026-11",
-        "bottleneck": "Preprint stage — pending peer review"
+        "bottleneck": "Preprint stage, pending peer review"
       }
     },
     {
@@ -737,7 +737,7 @@ window.FRONTIER_DATA = {
       "metrics": {
         "impact": "Frontier Quantum & Physics preprint",
         "timeline": "Submitted 2026-11",
-        "bottleneck": "Preprint stage — pending peer review"
+        "bottleneck": "Preprint stage, pending peer review"
       }
     },
     {
@@ -833,7 +833,7 @@ window.FRONTIER_DATA = {
       "metrics": {
         "impact": "Frontier Materials & Energy preprint",
         "timeline": "Submitted 2026-11",
-        "bottleneck": "Preprint stage — pending peer review"
+        "bottleneck": "Preprint stage, pending peer review"
       }
     },
     {
@@ -929,7 +929,7 @@ window.FRONTIER_DATA = {
       "metrics": {
         "impact": "Frontier Neuro & Biocomputing preprint",
         "timeline": "Submitted 2026-11",
-        "bottleneck": "Preprint stage — pending peer review"
+        "bottleneck": "Preprint stage, pending peer review"
       }
     },
     {
@@ -1025,7 +1025,7 @@ window.FRONTIER_DATA = {
       "metrics": {
         "impact": "Frontier Meta-Science preprint",
         "timeline": "Submitted 2026-11",
-        "bottleneck": "Preprint stage — pending peer review"
+        "bottleneck": "Preprint stage, pending peer review"
       }
     }
   ],
