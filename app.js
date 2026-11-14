@@ -1,5 +1,5 @@
 /**
- * Unseen Frontier — Application Logic
+ * Unseen Frontier: Application Logic
  * Handles filtering, interactive Signal vs. Hype SVG matrix, Deep Dive drawer,
  * Live OpenAlex + Europe PMC + HN Algolia sourcing, bookmarks, and shortcuts.
  */
@@ -434,7 +434,7 @@
     el.drawerBookmarkBtn.style.color = saved ? "var(--accent-amber)" : "";
   }
 
-  const DEFAULT_TITLE = "Unseen Frontier — Under-the-Radar AI & Science Intelligence";
+  const DEFAULT_TITLE = "Unseen Frontier | Under-the-Radar AI & Science Intelligence";
 
   function openReader(id) {
     const item = DATA.items.find((i) => i.id === id);
@@ -634,7 +634,7 @@
       el.statusOpenAlex.className = "source-pill ok";
       el.statusOpenAlex.textContent = `OpenAlex: ${oaRes.value.results.length} works`;
       for (const w of oaRes.value.results) {
-        const abstract = reconstructAbstract(w.abstract_inverted_index) || "OpenAlex indexed work — click to read full paper or preprint.";
+        const abstract = reconstructAbstract(w.abstract_inverted_index) || "OpenAlex indexed work. Click to read the full paper or preprint.";
         const oaUrl = w.open_access?.oa_url || w.doi || w.id;
         const venue = w.primary_location?.source?.display_name || "Preprint / Journal";
         papers.push({
@@ -730,7 +730,7 @@
         `
               )
               .join("")
-          : `<div class="drawer-box"><p style="color:var(--text-muted);">No recent HN discussions — a sign this topic is still deeply under the radar!</p></div>`;
+          : `<div class="drawer-box"><p style="color:var(--text-muted);">No recent HN discussions yet, a sign this topic is still deeply under the radar!</p></div>`;
     } else {
       el.statusHN.className = "source-pill err";
       el.statusHN.textContent = "HN Signal: Offline";
@@ -816,11 +816,11 @@
         return;
       }
       const md = state.bookmarks
-        .map((b) => `- **${b.title}** (${b.categoryLabel}) — [Source](${b.url})\n  ${b.tldr}`)
+        .map((b) => `- **${b.title}** (${b.categoryLabel}) - [Source](${b.url})\n  ${b.tldr}`)
         .join("\n\n");
       navigator.clipboard?.writeText(md).then(
         () => showToast("Reading list copied as Markdown!"),
-        () => showToast("Clipboard blocked — check permissions")
+        () => showToast("Clipboard blocked. Please check browser permissions.")
       );
     });
 
@@ -874,6 +874,45 @@
   // =========================================================================
   // Boot
   // =========================================================================
+  function updateDynamicMeta() {
+    const footerEl = document.getElementById("footerDynamicStatus");
+    if (footerEl) {
+      const dailyCount = DATA.dailyCount || 0;
+      footerEl.innerHTML = `<strong>Unseen Frontier</strong>: ${DATA.items.length} signals (${dailyCount} auto-synced today) | Last synced ${escapeHtml(DATA.lastUpdated || "today")} | Daily refresh at 08:00 UK time.`;
+    }
+    const schemaEl = document.getElementById("jsonLdSchema");
+    if (schemaEl) {
+      try {
+        const schema = JSON.parse(schemaEl.textContent);
+        schema.dateModified = DATA.lastUpdated;
+        schema.mainEntity.numberOfItems = DATA.items.length;
+        schemaEl.textContent = JSON.stringify(schema);
+      } catch {
+        // Ignore JSON-LD parse errors
+      }
+    }
+  }
+
+  async function refreshFromJsonIfOnline() {
+    if (window.location.protocol === "file:") return;
+    try {
+      const res = await fetch(`data.json?t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) return;
+      const fresh = await res.json();
+      if (fresh && Array.isArray(fresh.items) && fresh.items.length > 0) {
+        DATA.items = fresh.items;
+        DATA.lastUpdated = fresh.lastUpdated;
+        DATA.dailyCount = fresh.dailyCount;
+        renderHero();
+        renderMatrixChart();
+        renderCuratedCards();
+        updateDynamicMeta();
+      }
+    } catch {
+      // Fall back silently to bundled data.js
+    }
+  }
+
   function init() {
     initTheme();
     saveBookmarks();
@@ -882,7 +921,9 @@
     renderCategoryPills();
     renderCuratedCards();
     renderLivePresets();
+    updateDynamicMeta();
     bindEvents();
+    refreshFromJsonIfOnline();
 
     if (window.location.hash.startsWith("#signal=")) {
       const targetId = decodeURIComponent(window.location.hash.slice("#signal=".length));

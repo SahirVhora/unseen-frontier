@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Unseen Frontier — Under-the-Radar AI &amp; Science Intelligence</title>
-  <meta name="description" content="A high-signal observatory for ongoing breakthroughs in AI and Science that most people haven't heard about yet. Auto-updated daily from arXiv, OpenAlex, Europe PMC &amp; Hacker News." />
+  <title>Unseen Frontier | Under-the-Radar AI &amp; Science Intelligence</title>
+  <meta name="description" content="A high-signal observatory for ongoing breakthroughs in AI and Science that most people haven't heard about yet. Auto-updated daily at 8 AM UK time from arXiv, OpenAlex, Europe PMC &amp; Hacker News." />
   <meta name="keywords" content="AI breakthroughs, underreported science, arXiv preprints, mechanistic interpretability, genomic AI, quantum physics, materials discovery, meta-science" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#07090e" />
@@ -16,22 +16,22 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Unseen Frontier" />
-  <meta property="og:title" content="Unseen Frontier — Under-the-Radar AI &amp; Science Intelligence" />
+  <meta property="og:title" content="Unseen Frontier | Under-the-Radar AI &amp; Science Intelligence" />
   <meta property="og:description" content="Daily curated &amp; auto-sourced breakthroughs in AI, Genomics, Quantum Physics, Materials &amp; Meta-Science. High signal, zero hype." />
   <meta property="og:image" content="og-image.svg" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Unseen Frontier — Under-the-Radar AI &amp; Science" />
+  <meta name="twitter:title" content="Unseen Frontier | Under-the-Radar AI &amp; Science" />
   <meta name="twitter:description" content="Daily under-the-radar breakthroughs in AI and Science with Plain English &amp; Technical Deep Dives." />
   <meta name="twitter:image" content="og-image.svg" />
 
   <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
+  <script type="application/ld+json" id="jsonLdSchema">
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Unseen Frontier — AI & Science Signal Observatory",
+    "name": "Unseen Frontier: AI & Science Signal Observatory",
     "description": "Daily curated and auto-sourced under-the-radar breakthroughs in artificial intelligence, genomics, quantum physics, materials science, and meta-science.",
     "inLanguage": "en",
     "isAccessibleForFree": true,
@@ -198,7 +198,7 @@
           <span class="eyebrow"><span class="live-pulse inline"></span> Real-Time Open Science Sourcing</span>
           <h1 class="live-title">Live Preprint &amp; Research Radar</h1>
           <p class="live-desc">
-            Queries <strong>OpenAlex</strong> (indexing arXiv, bioRxiv, Nature &amp; Science), <strong>Europe PMC</strong> (biomedical preprints), and <strong>Hacker News</strong> simultaneously—ranking recent papers by scholarly momentum vs. mainstream buzz.
+            Queries <strong>OpenAlex</strong> (indexing arXiv, bioRxiv, Nature &amp; Science), <strong>Europe PMC</strong> (biomedical preprints), and <strong>Hacker News</strong> simultaneously, ranking recent papers by scholarly momentum vs. mainstream buzz.
           </p>
         </div>
 
@@ -251,9 +251,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>
-        <strong>Unseen Frontier</strong> — Built for curious minds tracking high-signal AI &amp; Science.
-        Curated briefs include dual-depth explanations; Live Radar connects directly to OpenAlex, Europe PMC &amp; Algolia HN APIs.
+      <p id="footerDynamicStatus">
+        <strong>Unseen Frontier</strong>: High-signal AI &amp; Science observatory, auto-synced daily at 08:00 UK time.
       </p>
       <p class="footer-meta">Press <kbd>?</kbd> for shortcuts · Works offline &amp; online</p>
     </div>

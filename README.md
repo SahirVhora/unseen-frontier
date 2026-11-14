@@ -1,6 +1,6 @@
-# Unseen Frontier — AI & Science Signal Observatory
+# Unseen Frontier: AI & Science Signal Observatory
 
-A zero-dependency, SEO-optimized web observatory for discovering ongoing breakthroughs in AI and Science that most people aren't aware of yet—**auto-regenerated daily via GitHub Actions** and hosted on **GitHub Pages**.
+A zero-dependency, SEO-optimized web observatory for discovering ongoing breakthroughs in AI and Science that most people aren't aware of yet, **auto-regenerated daily via GitHub Actions** and hosted on **GitHub Pages**.
 
 ## Features
 - **Daily Auto-Sync (`scripts/update_feed.py`)**: GitHub Actions runs every day at `06:00 UTC` to fetch the latest under-the-radar papers from **OpenAlex**, **arXiv**, and **Hacker News**, scores them for *High Signal / Low Buzz*, and regenerates `data.js`, `data.json`, `sitemap.xml`, and `feed.xml`.

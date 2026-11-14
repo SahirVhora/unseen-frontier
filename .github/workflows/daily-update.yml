@@ -2,8 +2,8 @@ name: Daily Frontier Sync & GitHub Pages Deploy
 
 on:
   schedule:
-    # Runs every day at 06:00 UTC
-    - cron: "0 6 * * *"
+    # Runs at 07:00 and 08:00 UTC so 08:00 Europe/London is hit year-round (GMT and BST)
+    - cron: "0 7,8 * * *"
   push:
     branches: ["main"]
   workflow_dispatch:
@@ -18,7 +18,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check-uk-time:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Verify 08:00 AM UK time for scheduled runs
+        id: check
+        run: |
+          python3 -c '
+          import datetime, os
+          from zoneinfo import ZoneInfo
+          event = os.environ.get("GITHUB_EVENT_NAME", "")
+          uk_hour = datetime.datetime.now(ZoneInfo("Europe/London")).hour
+          should = (event != "schedule") or (uk_hour == 8)
+          print(f"event={event}, uk_hour={uk_hour}, should_run={should}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"should_run={str(should).lower()}\n")
+          '
+
   update-and-build:
+    needs: check-uk-time
+    if: needs.check-uk-time.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository

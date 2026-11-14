@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unseen Frontier — Daily Dynamic Source Regenerator
+Unseen Frontier: Daily Dynamic Source Regenerator
 Fetches the latest under-the-radar AI & Science preprints/papers from:
   1. OpenAlex API (arXiv, bioRxiv, Nature, Science, etc.)
   2. arXiv Atom API (cs.AI, cs.LG, q-bio, cond-mat.mtrl-sci, physics)
@@ -236,7 +236,7 @@ def fetch_arxiv(topic: dict) -> list[dict]:
                 "metrics": {
                     "impact": f"Frontier {topic['categoryLabel']} preprint",
                     "timeline": f"Submitted {published}",
-                    "bottleneck": "Preprint stage — pending peer review",
+                    "bottleneck": "Preprint stage, pending peer review",
                 },
             }
         )
@@ -316,7 +316,7 @@ def write_rss(items: list[dict], today_rfc: str) -> None:
     rss = f"""<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
   <channel>
-    <title>Unseen Frontier — AI &amp; Science Signal Observatory</title>
+    <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>{base_url}</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
     <lastBuildDate>{today_rfc}</lastBuildDate>
