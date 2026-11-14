@@ -1,0 +1,16 @@
+{
+  "name": "Unseen Frontier — AI & Science Signal Observatory",
+  "short_name": "Unseen Frontier",
+  "description": "Daily under-the-radar breakthroughs in AI and Science. High signal, zero hype.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090e",
+  "theme_color": "#22d3ee",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

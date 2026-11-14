@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unseen Frontier — Under-the-Radar AI &amp; Science Intelligence</title>
+  <meta name="description" content="A high-signal observatory for ongoing breakthroughs in AI and Science that most people haven't heard about yet. Auto-updated daily from arXiv, OpenAlex, Europe PMC &amp; Hacker News." />
+  <meta name="keywords" content="AI breakthroughs, underreported science, arXiv preprints, mechanistic interpretability, genomic AI, quantum physics, materials discovery, meta-science" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#07090e" />
+  <link rel="canonical" href="https://unseen-frontier.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="Unseen Frontier RSS Feed" href="feed.xml" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Unseen Frontier" />
+  <meta property="og:title" content="Unseen Frontier — Under-the-Radar AI &amp; Science Intelligence" />
+  <meta property="og:description" content="Daily curated &amp; auto-sourced breakthroughs in AI, Genomics, Quantum Physics, Materials &amp; Meta-Science. High signal, zero hype." />
+  <meta property="og:image" content="og-image.svg" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Unseen Frontier — Under-the-Radar AI &amp; Science" />
+  <meta name="twitter:description" content="Daily under-the-radar breakthroughs in AI and Science with Plain English &amp; Technical Deep Dives." />
+  <meta name="twitter:image" content="og-image.svg" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Unseen Frontier — AI & Science Signal Observatory",
+    "description": "Daily curated and auto-sourced under-the-radar breakthroughs in artificial intelligence, genomics, quantum physics, materials science, and meta-science.",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "mainEntity": {
+      "@type": "ItemList",
+      "name": "Under-the-Radar AI & Science Signals"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+  </div>
+
+  <!-- Top Sticky Command Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Unseen Frontier Home">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span class="brand-text">
+          <span class="brand-name">Unseen Frontier</span>
+          <span class="brand-sub">AI &amp; Science Signal Observatory</span>
+        </span>
+      </a>
+
+      <nav class="mode-switcher" aria-label="Primary view mode">
+        <button class="mode-btn active" data-mode="curated" id="btnModeCurated">
+          <span class="mode-dot"></span> Curated Briefs
+          <span class="pill-count" id="curatedCount">12</span>
+        </button>
+        <button class="mode-btn" data-mode="live" id="btnModeLive">
+          <span class="live-pulse" aria-hidden="true"></span> Live Preprint Radar
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="search-box" role="search">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <input
+            type="search"
+            id="globalSearch"
+            placeholder="Search breakthroughs, DNA, Lean 4..."
+            aria-label="Search breakthroughs"
+          />
+          <kbd class="kbd-hint" title="Press / or Cmd+K">/</kbd>
+        </div>
+
+        <button class="icon-btn" id="btnBookmarks" aria-label="Open saved reading list" title="Saved Briefs (B)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span class="badge-count" id="bookmarkCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="btnTheme" aria-label="Toggle color theme" title="Toggle Light/Dark Theme (T)">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="btnHelp" aria-label="Keyboard shortcuts" title="Keyboard Shortcuts (?)">
+          <span style="font-family: var(--font-mono); font-weight: 600; font-size: 0.85rem;">?</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <!-- CURATED VIEW -->
+    <section id="curatedView">
+      <!-- Hero Spotlight + Interactive Signal Matrix -->
+      <section class="hero-grid" aria-label="Featured breakthrough and signal matrix">
+        <article class="hero-card" id="heroSpotlight">
+          <!-- Populated dynamically from featured item -->
+        </article>
+
+        <aside class="matrix-card" aria-label="Impact vs Mainstream Awareness Chart">
+          <div class="matrix-header">
+            <div>
+              <span class="eyebrow">Signal vs. Hype Matrix</span>
+              <h2 class="matrix-title">Where the Hidden Gems Live</h2>
+            </div>
+            <span class="matrix-legend-badge">Click any dot to inspect</span>
+          </div>
+          <div class="matrix-svg-wrap" id="matrixChart"></div>
+          <div class="matrix-footer">
+            <span class="quadrant-note"><strong>Top-Left Quadrant:</strong> High scientific impact, &lt;25% mainstream awareness.</span>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Filter & Control Ribbon -->
+      <section class="controls-bar" aria-label="Filter and sort breakthroughs">
+        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Frontier domains">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="controls-right">
+          <label class="toggle-chip" title="Show only breakthroughs with under 20% mainstream media awareness">
+            <input type="checkbox" id="filterHiddenGems" />
+            <span>Hidden Gems Only (&lt;20% buzz)</span>
+          </label>
+
+          <select id="sortSelect" class="select-control" aria-label="Sort breakthroughs">
+            <option value="gem">Sort: Hidden Gem Score</option>
+            <option value="impact">Sort: Highest Impact</option>
+            <option value="obscure">Sort: Least Known First</option>
+            <option value="newest">Sort: Most Recent</option>
+          </select>
+
+          <div class="view-toggle" role="group" aria-label="Layout view">
+            <button class="view-btn active" data-view="grid" id="btnViewGrid" title="Bento Grid">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </button>
+            <button class="view-btn" data-view="list" id="btnViewList" title="Compact Briefings">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <line x1="8" y1="6" x2="21" y2="6"></line>
+                <line x1="8" y1="12" x2="21" y2="12"></line>
+                <line x1="8" y1="18" x2="21" y2="18"></line>
+                <circle cx="4" cy="6" r="1"></circle>
+                <circle cx="4" cy="12" r="1"></circle>
+                <circle cx="4" cy="18" r="1"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results Summary -->
+      <div class="results-meta">
+        <span id="resultsCount">Showing 12 breakthroughs</span>
+        <button class="text-btn hidden" id="btnResetFilters">Reset filters</button>
+      </div>
+
+      <!-- Cards Grid -->
+      <section class="cards-grid" id="cardsContainer" aria-live="polite">
+        <!-- Populated by JS -->
+      </section>
+    </section>
+
+    <!-- LIVE PREPRINT & PAPER RADAR VIEW -->
+    <section id="liveView" class="hidden" aria-label="Live Preprint and Science Radar">
+      <div class="live-hero">
+        <div class="live-hero-text">
+          <span class="eyebrow"><span class="live-pulse inline"></span> Real-Time Open Science Sourcing</span>
+          <h1 class="live-title">Live Preprint &amp; Research Radar</h1>
+          <p class="live-desc">
+            Queries <strong>OpenAlex</strong> (indexing arXiv, bioRxiv, Nature &amp; Science), <strong>Europe PMC</strong> (biomedical preprints), and <strong>Hacker News</strong> simultaneously—ranking recent papers by scholarly momentum vs. mainstream buzz.
+          </p>
+        </div>
+
+        <form class="live-search-form" id="liveSearchForm">
+          <input
+            type="text"
+            id="liveQueryInput"
+            class="live-input"
+            placeholder="Enter any frontier topic (e.g. 'sparse autoencoder', 'room temperature', 'organoid')..."
+            value="sparse autoencoder mechanistic interpretability"
+          />
+          <button type="submit" class="primary-btn" id="btnLiveFetch">
+            <span>Scan Frontiers</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </button>
+        </form>
+
+        <div class="preset-row" id="livePresets">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="live-status-bar" id="liveStatusBar">
+        <span id="liveStatusText">Pick a topic above or enter your own query to fetch live papers.</span>
+        <span class="source-badges">
+          <span class="source-pill" id="statusOpenAlex">OpenAlex: Ready</span>
+          <span class="source-pill" id="statusEuropePMC">Europe PMC: Ready</span>
+          <span class="source-pill" id="statusHN">HN Signal: Ready</span>
+        </span>
+      </div>
+
+      <div class="live-layout">
+        <div class="live-papers-col">
+          <h2 class="section-heading">Latest Papers &amp; Preprints</h2>
+          <div id="livePapersContainer" class="live-cards-stack">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+        <aside class="live-hn-col">
+          <h2 class="section-heading">Technical Community Signal (HN)</h2>
+          <div id="liveHNContainer" class="hn-stack">
+            <!-- Populated by JS -->
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Unseen Frontier</strong> — Built for curious minds tracking high-signal AI &amp; Science.
+        Curated briefs include dual-depth explanations; Live Radar connects directly to OpenAlex, Europe PMC &amp; Algolia HN APIs.
+      </p>
+      <p class="footer-meta">Press <kbd>?</kbd> for shortcuts · Works offline &amp; online</p>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Deep Dive Reader Drawer -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="reader-drawer hidden" id="readerDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-header">
+      <div class="drawer-header-meta" id="drawerCategory"></div>
+      <div class="drawer-header-actions">
+        <button class="icon-btn" id="drawerBookmarkBtn" title="Save to Reading List">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" id="drawerCloseBtn" aria-label="Close reader">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="drawerBody">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- Saved Bookmarks Drawer -->
+  <aside class="bookmarks-drawer hidden" id="bookmarksDrawer" role="dialog" aria-modal="true" aria-labelledby="bookmarksTitle">
+    <div class="drawer-header">
+      <div>
+        <span class="eyebrow">Personal Library</span>
+        <h2 id="bookmarksTitle" style="font-size: 1.25rem; margin: 0;">Saved Briefs &amp; Papers</h2>
+      </div>
+      <button class="icon-btn" id="bookmarksCloseBtn" aria-label="Close saved briefs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="bookmarks-toolbar">
+      <button class="secondary-btn" id="btnExportBookmarks">Export Markdown</button>
+      <button class="text-btn danger" id="btnClearBookmarks">Clear All</button>
+    </div>
+    <div class="bookmarks-list" id="bookmarksList"></div>
+  </aside>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal hidden" id="shortcutsModal" role="dialog" aria-modal="true" aria-labelledby="shortcutsTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="shortcutsTitle">Keyboard Shortcuts</h2>
+        <button class="icon-btn" id="shortcutsCloseBtn" aria-label="Close shortcuts">✕</button>
+      </div>
+      <div class="shortcuts-grid">
+        <div class="shortcut-row"><kbd>/</kbd> or <kbd>⌘K</kbd> <span>Focus instant search</span></div>
+        <div class="shortcut-row"><kbd>L</kbd> <span>Toggle Curated / Live Radar</span></div>
+        <div class="shortcut-row"><kbd>B</kbd> <span>Open Saved Reading List</span></div>
+        <div class="shortcut-row"><kbd>T</kbd> <span>Toggle Dark / Light Theme</span></div>
+        <div class="shortcut-row"><kbd>Esc</kbd> <span>Close open drawer or modal</span></div>
+        <div class="shortcut-row"><kbd>?</kbd> <span>Show this help dialog</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
