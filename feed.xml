@@ -4,7 +4,7 @@
     <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Sat, 14 Nov 2026 19:50:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 09:15:46 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
@@ -90,59 +90,59 @@
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Understanding the Inner Workings of a State-Space Foundation Model for Limit Order Books</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-understanding-the-inner-workings-of-a-state-spac</link>
-      <guid isPermaLink="false">daily-ai-understanding-the-inner-workings-of-a-state-spac</guid>
-      <description>Autoregressive foundation models offer state-of-the-art capabilities to simulate the market by generating the message flow of limit order books (LOBs). Yet, without understanding their inner workings, research directions are hard to narrow and practical use in real-world trading environments remains uncertain. This study therefore asks what these models actually learn about mar...</description>
+      <title>Molecular Optimization Algorithm Based on Scaffold-Guided Crossover and Molecular-Diversity Elite Preservation</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-molecular-optimization-algorithm-based-on-scaffo</link>
+      <guid isPermaLink="false">daily-ai-molecular-optimization-algorithm-based-on-scaffo</guid>
+      <description>Constrained docking-oriented lead optimization is an important task in computational drug discovery. Existing molecular optimization methods may suffer from structural convergence during evolutionary search, which can restrict exploration of potentially useful molecular regions. To address this issue, this study proposes a molecular optimization framework based on scaffold-guid...</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Mapping Feature Drift: Cross-Layer Correspondence and Polysemanticity in Qwen2.5-3b</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-mapping-feature-drift-cross-layer-correspondence</link>
-      <guid isPermaLink="false">daily-ai-mapping-feature-drift-cross-layer-correspondence</guid>
-      <description>Abstract Sparse Autoencoders (SAEs) have emerged as an important tool in mechanistic interpretability, enabling the decomposition of internal activations in large language models (LLMs) into sparse, interpretable feature representations. Despite recent advances in SAE-based analysis, understanding how these features are organized across transformer layers and how individual fea...</description>
+      <title>Title Pending 10324</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-title-pending-10324</link>
+      <guid isPermaLink="false">daily-ai-title-pending-10324</guid>
+      <description>The extraordinary success of recent Large Language Models (LLMs) on a diverse array of tasks has led to an explosion of scientific and philosophical theorizing aimed at explaining how they do what they do. Unfortunately, disagreement over fundamental theoretical issues has led to stalemate, with entrenched camps of LLM optimists and pessimists often committed to very different ...</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Unbundling Multimodal Vision Encoding</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-unbundling-multimodal-vision-encoding</link>
-      <guid isPermaLink="false">arxiv-ai-unbundling-multimodal-vision-encoding</guid>
-      <description>How multimodal language models should encode visual input remains up for debate. Most models use a pretrained vision encoder, while some recent recipes train the encoder from scratch with the language model or remove it entirely. Vision encoders bundle together three design choices: a visual prior from upstream pretraining, dedicated vision capacity, and pre-fusion placement of...</description>
+      <title>Tokenisation is not in APX</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-tokenisation-is-not-in-apx</link>
+      <guid isPermaLink="false">arxiv-ai-tokenisation-is-not-in-apx</guid>
+      <description>In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets. We further ...</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Development and characterization of a larp7 knockout zebrafish model for alazami syndrome</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-development-and-characterization-of-a-larp7-knoc</link>
-      <guid isPermaLink="false">daily-bio-development-and-characterization-of-a-larp7-knoc</guid>
-      <description>Alazami syndrome (AS) is a rare autosomal recessive disorder characterized by severe growth restriction, significantly impaired intellectual development, microcephaly, and distinctive facial features, caused by biallelic pathogenic variants in the LARP7 gene. However, the phenotype remains poorly defined due to the limited number of reported cases and the impact of its defects ...</description>
+      <title>Small extracellular vesicles as liquid biopsy targets and precision therapeutics for metabolic dysfunction-associated steatotic liver disease</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-small-extracellular-vesicles-as-liquid-biopsy-ta</link>
+      <guid isPermaLink="false">daily-bio-small-extracellular-vesicles-as-liquid-biopsy-ta</guid>
+      <description>Metabolic dysfunction-associated steatotic liver disease (MASLD) affects over one-third of the global population, yet robust molecular biomarkers for early disease activity and treatment monitoring remain limited. Small extracellular vesicles (sEVs) carry nucleic acids, proteins, and lipids that reflect disease-associated intercellular signaling and are being investigated as li...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Prediction of lncRNA-protein interacting pairs using LLM embeddings based on evolutionary information</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-prediction-of-lncrna-protein-interacting-pairs-u</link>
-      <guid isPermaLink="false">daily-bio-prediction-of-lncrna-protein-interacting-pairs-u</guid>
-      <description>Interactions of long non-coding RNAs (lncRNAs) with proteins is responsible for numerous cellular processes, including transcriptional regulation, chromatin remodeling, cell differentiation, and intracellular signaling. Several computational methods have been developed for predicting lncRNA–protein interaction (LPI) pairs; however, many existing approaches were developed using ...</description>
+      <title>Induced negative energy balance during early pregnancy in ewes reveals metabolic and luteal adaptations impacting maternal recognition of pregnancy</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-induced-negative-energy-balance-during-early-pre</link>
+      <guid isPermaLink="false">daily-bio-induced-negative-energy-balance-during-early-pre</guid>
+      <description>In sheep, maternal recognition of pregnancy (MRP) occurs on Days 12–15 of gestation and depends on interferon tau (IFNT) to prevent luteolysis and sustain corpora lutea (CL) function. Metabolic challenges such as negative energy balance (NEB) may interfere with this critical process. This study aimed to investigate the effects of short-term induced NEB during early gestation on...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>MutAtlas: A PDB-Wide Energy-Guided Atlas of Protein Mutation Effects</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-mutatlas-a-pdb-wide-energy-guided-atlas-of-prote</link>
-      <guid isPermaLink="false">arxiv-bio-mutatlas-a-pdb-wide-energy-guided-atlas-of-prote</guid>
-      <description>Protein mutation effect prediction is fundamental to protein engineering and disease variant interpretation, yet experimentally measured mutation data remain accurate but extremely sparse. To provide scalable supplementary mutation signals, we construct a PDB-wide mutation augmentation dataset that exhaustively enumerates single-site substitutions on experimentally resolved pro...</description>
+      <title>Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-bayesian-learning-of-spatially-heterogeneous-cau</link>
+      <guid isPermaLink="false">arxiv-bio-bayesian-learning-of-spatially-heterogeneous-cau</guid>
+      <description>Spatial transcriptomics preserves the location of each expression profile, making it possible to study how gene regulatory networks differ within a tissue. Across regions of a tissue, regulatory relationships may vary and even reverse direction, so identifying the causal relationships in a specific pathological region can provide insight into therapeutic targets. We propose Spa...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>High-harmonic generation during ultrafast melting of a Mott insulating state</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-high-harmonic-generation-during-ultrafast-meltin</link>
-      <guid isPermaLink="false">daily-physics-high-harmonic-generation-during-ultrafast-meltin</guid>
-      <description>Abstract Solids in an intense laser field show high-harmonic generation (HHG), which can provide information on carrier dynamics and band structures in weakly correlated systems. In strongly correlated systems, a laser field can induce a transition between the various electronic phases formed by the entanglement of charge, spin, and orbital degrees of freedom via carrier genera...</description>
+      <title>Quantum Geometric Injection and Shift Optical Forces Drive Coherent Phonons</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-quantum-geometric-injection-and-shift-optical-fo</link>
+      <guid isPermaLink="false">daily-physics-quantum-geometric-injection-and-shift-optical-fo</guid>
+      <description>We develop a gauge-invariant quantum-geometric theory of light-induced Raman forces driving coherent lattice dynamics in solids. We show that the resonant interband response separates into injection and shift forces, providing the lattice analogue of injection and shift photocurrents. Crucially, the electronic quantum metric and Berry curvature directly govern these forces, wei...</description>
       <category>Quantum &amp; Physics</category>
     </item>
     <item>
-      <title>Electron-phonon coupling and electronic transport at the moiré scale in twisted bilayer graphene</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-electron-phonon-coupling-and-electronic-transpor</link>
-      <guid isPermaLink="false">daily-physics-electron-phonon-coupling-and-electronic-transpor</guid>
-      <description>Abstract First-principles calculations can accurately describe electron-phonon (e-ph) interactions and electronic transport in a wide range of materials, but are currently limited to unit cells with up to ~100 atoms due to computational cost. Here, we develop an atomistic electronic potential with Holstein- and Peierls-like terms for modeling e-ph interactions and phonon-limite...</description>
+      <title>Atomically Resolving Magnetic Triple- q State in Antiferromagnetic Mn Monolayer Interfaced with Bismuthene</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-atomically-resolving-magnetic-triple-q-state-in-</link>
+      <guid isPermaLink="false">daily-physics-atomically-resolving-magnetic-triple-q-state-in-</guid>
+      <description>Two-dimensional bismuthene with its unique honeycomb lattice and strong spin–orbit coupling (SOC) is anticipated to have an impact on monolayer (ML) noncollinear antiferromagnets. Here, we have systematically investigated the magnetic triple-q (3Q) state in bismuthene-covered (1 × 1)-Mn/Ag(111) by exploiting spin-polarized scanning tunneling microscopy (SP-STM) and density-func...</description>
       <category>Quantum &amp; Physics</category>
     </item>
   </channel>
