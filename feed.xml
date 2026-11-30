@@ -4,7 +4,7 @@
     <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Fri, 27 Nov 2026 09:15:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:09:21 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
@@ -104,11 +104,18 @@
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Tokenisation is not in APX</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-tokenisation-is-not-in-apx</link>
-      <guid isPermaLink="false">arxiv-ai-tokenisation-is-not-in-apx</guid>
-      <description>In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets. We further ...</description>
+      <title>Local Matters: Calibration Requirements in Online Conformal Forecasting</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-local-matters-calibration-requirements-in-online</link>
+      <guid isPermaLink="false">arxiv-ai-local-matters-calibration-requirements-in-online</guid>
+      <description>This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conforma...</description>
       <category>AI &amp; Interpretability</category>
+    </item>
+    <item>
+      <title>Significant response to tislelizumab plus bevacizumab in a patient with microsatellite instability-high colon cancer: A case report and review of literature</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-significant-response-to-tislelizumab-plus-bevaci</link>
+      <guid isPermaLink="false">daily-bio-significant-response-to-tislelizumab-plus-bevaci</guid>
+      <description>BACKGROUND Programmed cell death protein-1 inhibitors are established treatments for advanced microsatellite instability-high (MSI-H) colorectal cancer; however, primary and acquired resistance persist. Recent studies have indicated that combining programmed cell death protein-1 inhibitors with anti-angiogenic targeted agents has been explored as a strategy to improve responses...</description>
+      <category>Bio &amp; Genomics</category>
     </item>
     <item>
       <title>Small extracellular vesicles as liquid biopsy targets and precision therapeutics for metabolic dysfunction-associated steatotic liver disease</title>
@@ -118,31 +125,24 @@
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Induced negative energy balance during early pregnancy in ewes reveals metabolic and luteal adaptations impacting maternal recognition of pregnancy</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-induced-negative-energy-balance-during-early-pre</link>
-      <guid isPermaLink="false">daily-bio-induced-negative-energy-balance-during-early-pre</guid>
-      <description>In sheep, maternal recognition of pregnancy (MRP) occurs on Days 12–15 of gestation and depends on interferon tau (IFNT) to prevent luteolysis and sustain corpora lutea (CL) function. Metabolic challenges such as negative energy balance (NEB) may interfere with this critical process. This study aimed to investigate the effects of short-term induced NEB during early gestation on...</description>
+      <title>MKC: Exact k-mer Counting into a Compact Cache-Line Cuckoo Index</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-mkc-exact-k-mer-counting-into-a-compact-cache-li</link>
+      <guid isPermaLink="false">arxiv-bio-mkc-exact-k-mer-counting-into-a-compact-cache-li</guid>
+      <description>Querying the counts of individual k-mers is an essential step of assembly evaluation and metagenomic classification. Disk-based counters such as KMC 3 count in bounded memory but write sorted lists that are slow to query, whereas hash-based counters such as Hackgap hold large in-memory tables for all distinct k-mers. In this paper, we propose an exact canonical k-mer counter ca...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Bayesian Learning of Spatially Heterogeneous Causal Structure in Spatial Transcriptomics</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-bayesian-learning-of-spatially-heterogeneous-cau</link>
-      <guid isPermaLink="false">arxiv-bio-bayesian-learning-of-spatially-heterogeneous-cau</guid>
-      <description>Spatial transcriptomics preserves the location of each expression profile, making it possible to study how gene regulatory networks differ within a tissue. Across regions of a tissue, regulatory relationships may vary and even reverse direction, so identifying the causal relationships in a specific pathological region can provide insight into therapeutic targets. We propose Spa...</description>
-      <category>Bio &amp; Genomics</category>
-    </item>
-    <item>
-      <title>Quantum Geometric Injection and Shift Optical Forces Drive Coherent Phonons</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-quantum-geometric-injection-and-shift-optical-fo</link>
-      <guid isPermaLink="false">daily-physics-quantum-geometric-injection-and-shift-optical-fo</guid>
-      <description>We develop a gauge-invariant quantum-geometric theory of light-induced Raman forces driving coherent lattice dynamics in solids. We show that the resonant interband response separates into injection and shift forces, providing the lattice analogue of injection and shift photocurrents. Crucially, the electronic quantum metric and Berry curvature directly govern these forces, wei...</description>
+      <title>Plasmonic Interaction and Charge Carrier Dynamics in Bi 2 Te 3 ‐Cu 2‐x S Heterostructures for Efficient Solar Water Evaporation</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-plasmonic-interaction-and-charge-carrier-dynamic</link>
+      <guid isPermaLink="false">daily-physics-plasmonic-interaction-and-charge-carrier-dynamic</guid>
+      <description>The optical response of topological insulators (TIs) provides unique opportunities for broadband light harvesting and photothermal energy conversion through their topological surface states (TSS). However, the interfacial optical interactions between TSS-related excitations and plasmonic semiconductors remain poorly understood. Herein, Bi2Te3-Cu2-xS TI-semiconductor heterostruc...</description>
       <category>Quantum &amp; Physics</category>
     </item>
     <item>
-      <title>Atomically Resolving Magnetic Triple- q State in Antiferromagnetic Mn Monolayer Interfaced with Bismuthene</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-atomically-resolving-magnetic-triple-q-state-in-</link>
-      <guid isPermaLink="false">daily-physics-atomically-resolving-magnetic-triple-q-state-in-</guid>
-      <description>Two-dimensional bismuthene with its unique honeycomb lattice and strong spin–orbit coupling (SOC) is anticipated to have an impact on monolayer (ML) noncollinear antiferromagnets. Here, we have systematically investigated the magnetic triple-q (3Q) state in bismuthene-covered (1 × 1)-Mn/Ag(111) by exploiting spin-polarized scanning tunneling microscopy (SP-STM) and density-func...</description>
+      <title>Lanthanide and Carbon Dot Hybrids (Ln&amp;CDs) for Sensing: A Unified Structure–Synthesis–Application Framework and Rational Design Toolbox</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-lanthanide-and-carbon-dot-hybrids-ln-cds-for-sen</link>
+      <guid isPermaLink="false">daily-physics-lanthanide-and-carbon-dot-hybrids-ln-cds-for-sen</guid>
+      <description>Lanthanide ions possess sharp emission, large Stokes shifts, and long fluorescence lifetimes, yet suffer from low absorptivity and severe aqueous quenching. The integration of lanthanides and carbon dots (CDs) combines their respective merits and overcomes individual drawbacks, endowing the hybrid with synergistic optical properties and versatile functions. However, a comprehen...</description>
       <category>Quantum &amp; Physics</category>
     </item>
   </channel>
