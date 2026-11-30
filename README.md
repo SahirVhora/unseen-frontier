@@ -2,6 +2,8 @@
 
 A zero-dependency, SEO-optimized web observatory for discovering ongoing breakthroughs in AI and Science that most people aren't aware of yet, **auto-regenerated daily via GitHub Actions** and hosted on **GitHub Pages**.
 
+[**Explore the science observatory**](https://sahirvhora.github.io/unseen-frontier/)
+
 ## Features
 - **Daily Auto-Sync (`scripts/update_feed.py`)**: GitHub Actions runs every day at `06:00 UTC` to fetch the latest under-the-radar papers from **OpenAlex**, **arXiv**, and **Hacker News**, scores them for *High Signal / Low Buzz*, and regenerates `data.js`, `data.json`, `sitemap.xml`, and `feed.xml`.
 - **Interactive Signal vs. Hype Matrix**: Visual SVG scatter plot highlighting high-impact, low-awareness breakthroughs.
