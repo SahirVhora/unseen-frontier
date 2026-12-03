@@ -4,7 +4,7 @@
     <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 19:09:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:38:38 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
@@ -104,11 +104,18 @@
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Local Matters: Calibration Requirements in Online Conformal Forecasting</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-local-matters-calibration-requirements-in-online</link>
-      <guid isPermaLink="false">arxiv-ai-local-matters-calibration-requirements-in-online</guid>
-      <description>This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conforma...</description>
+      <title>EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-egoco-from-egocentric-perception-to-object-centr</link>
+      <guid isPermaLink="false">arxiv-ai-egoco-from-egocentric-perception-to-object-centr</guid>
+      <description>Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, ...</description>
       <category>AI &amp; Interpretability</category>
+    </item>
+    <item>
+      <title>Serum hepatitis B virus markers reflect intrahepatic covalently closed circular DNA and transcriptional activity across chronic hepatitis B phases</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-serum-hepatitis-b-virus-markers-reflect-intrahep</link>
+      <guid isPermaLink="false">daily-bio-serum-hepatitis-b-virus-markers-reflect-intrahep</guid>
+      <description>BACKGROUND Covalently closed circular DNA (cccDNA) maintains hepatitis B virus (HBV) persistence through its transcriptional activity. While cccDNA and pregenomic RNA (pgRNA) are central to HBV replication, serum markers reflecting active cccDNA remain poorly defined across the phases of chronic hepatitis B (CHB). AIM To identify serum markers reflecting intrahepatic cccDNA and...</description>
+      <category>Bio &amp; Genomics</category>
     </item>
     <item>
       <title>Significant response to tislelizumab plus bevacizumab in a patient with microsatellite instability-high colon cancer: A case report and review of literature</title>
@@ -118,31 +125,24 @@
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Small extracellular vesicles as liquid biopsy targets and precision therapeutics for metabolic dysfunction-associated steatotic liver disease</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-bio-small-extracellular-vesicles-as-liquid-biopsy-ta</link>
-      <guid isPermaLink="false">daily-bio-small-extracellular-vesicles-as-liquid-biopsy-ta</guid>
-      <description>Metabolic dysfunction-associated steatotic liver disease (MASLD) affects over one-third of the global population, yet robust molecular biomarkers for early disease activity and treatment monitoring remain limited. Small extracellular vesicles (sEVs) carry nucleic acids, proteins, and lipids that reflect disease-associated intercellular signaling and are being investigated as li...</description>
+      <title>When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and Scaling with cuDDL</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-when-does-a-gpu-shorten-all-pairs-genome-compari</link>
+      <guid isPermaLink="false">arxiv-bio-when-does-a-gpu-shorten-all-pairs-genome-compari</guid>
+      <description>A GPU shortens all-pairs genome comparison only when it accelerates stages on the end-to-end critical path. At hundreds of thousands of microbial genomes, the largest stage is $O(N)$ gzip inflation, $O(N^2)$ comparison, or $O(N^2)$ durable writes. When CPU and GPU comparators both saturate the drive, GPU compute saves no search time, though faster ingest still cuts wall time. W...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>MKC: Exact k-mer Counting into a Compact Cache-Line Cuckoo Index</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-mkc-exact-k-mer-counting-into-a-compact-cache-li</link>
-      <guid isPermaLink="false">arxiv-bio-mkc-exact-k-mer-counting-into-a-compact-cache-li</guid>
-      <description>Querying the counts of individual k-mers is an essential step of assembly evaluation and metagenomic classification. Disk-based counters such as KMC 3 count in bounded memory but write sorted lists that are slow to query, whereas hash-based counters such as Hackgap hold large in-memory tables for all distinct k-mers. In this paper, we propose an exact canonical k-mer counter ca...</description>
-      <category>Bio &amp; Genomics</category>
-    </item>
-    <item>
-      <title>Plasmonic Interaction and Charge Carrier Dynamics in Bi 2 Te 3 ‐Cu 2‐x S Heterostructures for Efficient Solar Water Evaporation</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-plasmonic-interaction-and-charge-carrier-dynamic</link>
-      <guid isPermaLink="false">daily-physics-plasmonic-interaction-and-charge-carrier-dynamic</guid>
-      <description>The optical response of topological insulators (TIs) provides unique opportunities for broadband light harvesting and photothermal energy conversion through their topological surface states (TSS). However, the interfacial optical interactions between TSS-related excitations and plasmonic semiconductors remain poorly understood. Herein, Bi2Te3-Cu2-xS TI-semiconductor heterostruc...</description>
+      <title>Probing Lifshitz transition by ultrafast pump pulse dynamics</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-probing-lifshitz-transition-by-ultrafast-pump-pu</link>
+      <guid isPermaLink="false">daily-physics-probing-lifshitz-transition-by-ultrafast-pump-pu</guid>
+      <description>We present a dynamical approach to detect changes in Fermi surface topology in a two-band model. Specifically, we show that the system&#x27;s response to a low intensity light pulse can precisely identify topological Lifshitz transitions. At a suitable frequency, the light resonantly couples valence and conduction electrons, leading to an oscillation in the interband coherence term....</description>
       <category>Quantum &amp; Physics</category>
     </item>
     <item>
-      <title>Lanthanide and Carbon Dot Hybrids (Ln&amp;CDs) for Sensing: A Unified Structure–Synthesis–Application Framework and Rational Design Toolbox</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-lanthanide-and-carbon-dot-hybrids-ln-cds-for-sen</link>
-      <guid isPermaLink="false">daily-physics-lanthanide-and-carbon-dot-hybrids-ln-cds-for-sen</guid>
-      <description>Lanthanide ions possess sharp emission, large Stokes shifts, and long fluorescence lifetimes, yet suffer from low absorptivity and severe aqueous quenching. The integration of lanthanides and carbon dots (CDs) combines their respective merits and overcomes individual drawbacks, endowing the hybrid with synergistic optical properties and versatile functions. However, a comprehen...</description>
+      <title>Origin of intrinsic hyperferroelectricity with electrically switchable polarization and multiple topological phases in LiZnAs</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-origin-of-intrinsic-hyperferroelectricity-with-e</link>
+      <guid isPermaLink="false">daily-physics-origin-of-intrinsic-hyperferroelectricity-with-e</guid>
+      <description>The intertwined hyperferroelectricity (HyFE), topological phononic and electronic phases, and Rashba spin splitting with reversible spin textures within a single material provide a promising route toward multifunctional quantum systems. Hyperferroelectric systems eliminate the need for screening the depolarization field in conventional ferroelectric Rashba topological phases. H...</description>
       <category>Quantum &amp; Physics</category>
     </item>
   </channel>
