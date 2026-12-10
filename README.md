@@ -5,7 +5,7 @@ A zero-dependency, SEO-optimized web observatory for discovering ongoing breakth
 [**Explore the science observatory**](https://sahirvhora.github.io/unseen-frontier/)
 
 ## Features
-- **Daily Auto-Sync (`scripts/update_feed.py`)**: GitHub Actions runs every day at `06:00 UTC` to fetch the latest under-the-radar papers from **OpenAlex**, **arXiv**, and **Hacker News**, scores them for *High Signal / Low Buzz*, and regenerates `data.js`, `data.json`, `sitemap.xml`, and `feed.xml`.
+- **Daily Auto-Sync (`scripts/update_feed.py`)**: GitHub Actions runs daily at 08:00 London time. It scores papers from **OpenAlex**, **arXiv**, and **Hacker News** and updates the site data, sitemap, and RSS feed.
 - **Interactive Signal vs. Hype Matrix**: Visual SVG scatter plot highlighting high-impact, low-awareness breakthroughs.
 - **Dual-Depth Reader Drawer**: Toggle between **Plain English** and **Technical Depth**, inspect TRL readiness, copy citations, and share deep-linked URLs (`#signal=<id>`).
 - **Live Preprint & Research Radar**: Real-time browser search across OpenAlex, Europe PMC, and Hacker News.
