@@ -4,7 +4,7 @@
     <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 08:38:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:52:53 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
@@ -90,6 +90,13 @@
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
+      <title>Classification of Persian Miniature Painting Schools Using a Vision Transformer and Transfer Learning</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-classification-of-persian-miniature-painting-sch</link>
+      <guid isPermaLink="false">daily-ai-classification-of-persian-miniature-painting-sch</guid>
+      <description>The automated attribution of historical paintings to their school of origin is a long-standing challenge at the intersection of computer vision and art history. This challenge is especially acute for non-Western art traditions, such as Persian miniature painting, for which digitized and labelled image corpora remain comparatively small. This paper addresses the classification o...</description>
+      <category>AI &amp; Interpretability</category>
+    </item>
+    <item>
       <title>Molecular Optimization Algorithm Based on Scaffold-Guided Crossover and Molecular-Diversity Elite Preservation</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-molecular-optimization-algorithm-based-on-scaffo</link>
       <guid isPermaLink="false">daily-ai-molecular-optimization-algorithm-based-on-scaffo</guid>
@@ -97,17 +104,10 @@
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Title Pending 10324</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-ai-title-pending-10324</link>
-      <guid isPermaLink="false">daily-ai-title-pending-10324</guid>
-      <description>The extraordinary success of recent Large Language Models (LLMs) on a diverse array of tasks has led to an explosion of scientific and philosophical theorizing aimed at explaining how they do what they do. Unfortunately, disagreement over fundamental theoretical issues has led to stalemate, with entrenched camps of LLM optimists and pessimists often committed to very different ...</description>
-      <category>AI &amp; Interpretability</category>
-    </item>
-    <item>
-      <title>EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-egoco-from-egocentric-perception-to-object-centr</link>
-      <guid isPermaLink="false">arxiv-ai-egoco-from-egocentric-perception-to-object-centr</guid>
-      <description>Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, ...</description>
+      <title>Let&#x27;s Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-let-s-fail-step-by-step-better-contrastive-disti</link>
+      <guid isPermaLink="false">arxiv-ai-let-s-fail-step-by-step-better-contrastive-disti</guid>
+      <description>Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domai...</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
@@ -125,24 +125,24 @@
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and Scaling with cuDDL</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-when-does-a-gpu-shorten-all-pairs-genome-compari</link>
-      <guid isPermaLink="false">arxiv-bio-when-does-a-gpu-shorten-all-pairs-genome-compari</guid>
-      <description>A GPU shortens all-pairs genome comparison only when it accelerates stages on the end-to-end critical path. At hundreds of thousands of microbial genomes, the largest stage is $O(N)$ gzip inflation, $O(N^2)$ comparison, or $O(N^2)$ durable writes. When CPU and GPU comparators both saturate the drive, GPU compute saves no search time, though faster ingest still cuts wall time. W...</description>
+      <title>Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-sensitivity-of-expression-derived-domains-to-ana</link>
+      <guid isPermaLink="false">arxiv-bio-sensitivity-of-expression-derived-domains-to-ana</guid>
+      <description>Spatial transcriptomics analyses involve many reasonable choices, from normalization to clustering resolution, and a study usually reports one. We ran a curated set of 30 pipelines on three public Visium sections (two mouse-brain, one breast-cancer) and all 864 combinations of our listed options on two of them, and measured how much the results agree. On the mouse-brain H&amp;E sec...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Probing Lifshitz transition by ultrafast pump pulse dynamics</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-probing-lifshitz-transition-by-ultrafast-pump-pu</link>
-      <guid isPermaLink="false">daily-physics-probing-lifshitz-transition-by-ultrafast-pump-pu</guid>
-      <description>We present a dynamical approach to detect changes in Fermi surface topology in a two-band model. Specifically, we show that the system&#x27;s response to a low intensity light pulse can precisely identify topological Lifshitz transitions. At a suitable frequency, the light resonantly couples valence and conduction electrons, leading to an oscillation in the interband coherence term....</description>
+      <title>Electrically tunable interfacial thermal conduction via electronic structure engineering in Au/Bi 1- x Sb x topological insulators</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-electrically-tunable-interfacial-thermal-conduct</link>
+      <guid isPermaLink="false">daily-physics-electrically-tunable-interfacial-thermal-conduct</guid>
+      <description>This work provides experimental evidence for the role of topological interface states in thermal conduction across a metal/topological insulator junction. It also shows that this conduction can be reversibly modulated by electrical current injection, offering an unprecedented approach toward active control of heat flow at solid-state interfaces. Specifically, the interfacial th...</description>
       <category>Quantum &amp; Physics</category>
     </item>
     <item>
-      <title>Origin of intrinsic hyperferroelectricity with electrically switchable polarization and multiple topological phases in LiZnAs</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-origin-of-intrinsic-hyperferroelectricity-with-e</link>
-      <guid isPermaLink="false">daily-physics-origin-of-intrinsic-hyperferroelectricity-with-e</guid>
-      <description>The intertwined hyperferroelectricity (HyFE), topological phononic and electronic phases, and Rashba spin splitting with reversible spin textures within a single material provide a promising route toward multifunctional quantum systems. Hyperferroelectric systems eliminate the need for screening the depolarization field in conventional ferroelectric Rashba topological phases. H...</description>
+      <title>Fluctuation-Induced Bistability in the Dissipative Dynamics of Generic Cavity-Matter Quantum Systems</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-fluctuation-induced-bistability-in-the-dissipati</link>
+      <guid isPermaLink="false">daily-physics-fluctuation-induced-bistability-in-the-dissipati</guid>
+      <description>We demonstrate that fluctuation-induced bistability is a robust and generic phenomenon in strongly interacting many-body systems with strong light-matter coupling. We identify a common microscopic mechanism based on resonances between photonic transitions and many-body energy scales, unifying the emergence of fluctuation-induced bistability for diverse types of matter, includin...</description>
       <category>Quantum &amp; Physics</category>
     </item>
   </channel>
