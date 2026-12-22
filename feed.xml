@@ -4,7 +4,7 @@
     <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 15:52:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:34 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
@@ -104,10 +104,10 @@
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Let&#x27;s Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-let-s-fail-step-by-step-better-contrastive-disti</link>
-      <guid isPermaLink="false">arxiv-ai-let-s-fail-step-by-step-better-contrastive-disti</guid>
-      <description>Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domai...</description>
+      <title>Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-atlas-persistent-spatial-memory-for-map-grounded</link>
+      <guid isPermaLink="false">arxiv-ai-atlas-persistent-spatial-memory-for-map-grounded</guid>
+      <description>Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation ...</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
@@ -125,24 +125,24 @@
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-sensitivity-of-expression-derived-domains-to-ana</link>
-      <guid isPermaLink="false">arxiv-bio-sensitivity-of-expression-derived-domains-to-ana</guid>
-      <description>Spatial transcriptomics analyses involve many reasonable choices, from normalization to clustering resolution, and a study usually reports one. We ran a curated set of 30 pipelines on three public Visium sections (two mouse-brain, one breast-cancer) and all 864 combinations of our listed options on two of them, and measured how much the results agree. On the mouse-brain H&amp;E sec...</description>
+      <title>Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-program-search-optimizes-the-evaluator-benchmark</link>
+      <guid isPermaLink="false">arxiv-bio-program-search-optimizes-the-evaluator-benchmark</guid>
+      <description>LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on hel...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Electrically tunable interfacial thermal conduction via electronic structure engineering in Au/Bi 1- x Sb x topological insulators</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-electrically-tunable-interfacial-thermal-conduct</link>
-      <guid isPermaLink="false">daily-physics-electrically-tunable-interfacial-thermal-conduct</guid>
-      <description>This work provides experimental evidence for the role of topological interface states in thermal conduction across a metal/topological insulator junction. It also shows that this conduction can be reversibly modulated by electrical current injection, offering an unprecedented approach toward active control of heat flow at solid-state interfaces. Specifically, the interfacial th...</description>
+      <title>A comprehensive review of nanomaterials: Their synthesis, properties and applications</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-a-comprehensive-review-of-nanomaterials-their-sy</link>
+      <guid isPermaLink="false">daily-physics-a-comprehensive-review-of-nanomaterials-their-sy</guid>
+      <description>Nanotechnology operates at the intersection of chemistry, physics, biology, and engineering, exploiting unique chemical and physical properties that emerge when materials are restricted to the nanoscale ( ). This review presents an integrative framework unifying the dimensional classification, synthetic strategies, characterization workflows, and application domains of nanostru...</description>
       <category>Quantum &amp; Physics</category>
     </item>
     <item>
-      <title>Fluctuation-Induced Bistability in the Dissipative Dynamics of Generic Cavity-Matter Quantum Systems</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-fluctuation-induced-bistability-in-the-dissipati</link>
-      <guid isPermaLink="false">daily-physics-fluctuation-induced-bistability-in-the-dissipati</guid>
-      <description>We demonstrate that fluctuation-induced bistability is a robust and generic phenomenon in strongly interacting many-body systems with strong light-matter coupling. We identify a common microscopic mechanism based on resonances between photonic transitions and many-body energy scales, unifying the emergence of fluctuation-induced bistability for diverse types of matter, includin...</description>
+      <title>From Molecular Recognition to Antibacterial Function: Unraveling the Structure-Interfacial Property Relationships in Electrospun Poly(vinyl alcohol)-Graphene Oxide Nanofibers</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=daily-physics-from-molecular-recognition-to-antibacterial-func</link>
+      <guid isPermaLink="false">daily-physics-from-molecular-recognition-to-antibacterial-func</guid>
+      <description>Understanding how interfacial interactions govern the performance of graphene-based polymer nanocomposites remains a critical challenge for rationally designing antimicrobial materials. In this work, electrospun poly(vinyl alcohol) (PVOH)graphene oxide (GO) nanofibers...</description>
       <category>Quantum &amp; Physics</category>
     </item>
   </channel>
