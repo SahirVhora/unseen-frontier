@@ -1296,3 +1296,7 @@ kbd {
     flex-direction: column;
   }
 }
+
+@media (max-width: 360px) {
+  .topbar-actions { flex-wrap: wrap; gap: 4px; }
+}
