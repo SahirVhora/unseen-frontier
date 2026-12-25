@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-25",
   "categories": [
     {
       "id": "all",
@@ -513,13 +513,13 @@
       }
     },
     {
-      "id": "arxiv-ai-atlas-persistent-spatial-memory-for-map-grounded",
+      "id": "arxiv-ai-looped-weight-space-programming-llm-written-tran",
       "featured": false,
       "isDaily": true,
       "category": "ai",
       "categoryLabel": "AI & Interpretability",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "subtitle": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explore...",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "subtitle": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped tran...",
       "date": "2026-12",
       "readTime": "3 min",
       "impactScore": 84,
@@ -532,12 +532,12 @@
         "cs.LG"
       ],
       "sourceName": "arXiv (cs.LG)",
-      "sourceUrl": "http://arxiv.org/abs/2612.35528v1",
-      "doi": "2612.35528v1",
-      "tldr": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation ...",
+      "sourceUrl": "http://arxiv.org/abs/2612.41432v1",
+      "doi": "2612.41432v1",
+      "tldr": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights s...",
       "whyMissed": "Fresh arXiv preprint in cs.LG (2026-12) before media coverage.",
-      "plainEnglish": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world chang...",
-      "technical": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded worl...",
+      "plainEnglish": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solv...",
+      "technical": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more comp...",
       "metrics": {
         "impact": "Frontier AI & Interpretability preprint",
         "timeline": "Submitted 2026-12",
@@ -609,13 +609,13 @@
       }
     },
     {
-      "id": "arxiv-bio-program-search-optimizes-the-evaluator-benchmark",
+      "id": "arxiv-bio-metalign-on-steroids-scalable-database-construct",
       "featured": false,
       "isDaily": true,
       "category": "bio",
       "categoryLabel": "Bio & Genomics",
-      "title": "Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards",
-      "subtitle": "LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A b...",
+      "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
+      "subtitle": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample t...",
       "date": "2026-12",
       "readTime": "3 min",
       "impactScore": 84,
@@ -628,12 +628,12 @@
         "q-bio.GN"
       ],
       "sourceName": "arXiv (q-bio.GN)",
-      "sourceUrl": "http://arxiv.org/abs/2612.35195v1",
-      "doi": "2612.35195v1",
-      "tldr": "LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on hel...",
+      "sourceUrl": "http://arxiv.org/abs/2612.41242v1",
+      "doi": "2612.41242v1",
+      "tldr": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample takes more than an hour. Much of that time goes to stages that run on one core while the rest of the node waits, and the pipeline writes large temporary files on...",
       "whyMissed": "Fresh arXiv preprint in q-bio.GN (2026-12) before media coverage.",
-      "plainEnglish": "LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on held-out data, it is trusted as a reward, but nothing ensures that it is proper, th...",
-      "technical": "LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on held-out data, it is trusted as a reward, but nothing ensures that it is proper, that is, optimized at the truth. In single-cell RNA-seq denois...",
+      "plainEnglish": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample takes more than an hour. Much of that time goes to stages that run on one core while the rest of the node waits, and the pipeline writes large temporary files on the assumption of a fast local filesystem. We present Metalign-on-Steroids, whi...",
+      "technical": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample takes more than an hour. Much of that time goes to stages that run on one core while the rest of the node waits, and the pipeline writes large temporary files on the assumption of a fast local filesystem. We present Metalign-on-Steroids, which parallelizes the two slowest parts of Metalign, building ...",
       "metrics": {
         "impact": "Frontier Bio & Genomics preprint",
         "timeline": "Submitted 2026-12",
@@ -705,13 +705,13 @@
       }
     },
     {
-      "id": "arxiv-physics-quanticsks-a-quantics-tensor-train-algorithm-for",
+      "id": "arxiv-physics-nonlinearity-induced-active-cooling",
       "featured": false,
       "isDaily": true,
       "category": "physics",
       "categoryLabel": "Quantum & Physics",
-      "title": "QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations",
-      "subtitle": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quanti...",
+      "title": "Nonlinearity-induced active cooling",
+      "subtitle": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. W...",
       "date": "2026-12",
       "readTime": "3 min",
       "impactScore": 84,
@@ -724,12 +724,12 @@
         "cond-mat.mes-hall"
       ],
       "sourceName": "arXiv (cond-mat.mes-hall)",
-      "sourceUrl": "http://arxiv.org/abs/2612.35517v1",
-      "doi": "2612.35517v1",
-      "tldr": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficie...",
+      "sourceUrl": "http://arxiv.org/abs/2612.41444v1",
+      "doi": "2612.41444v1",
+      "tldr": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. When a fixed structure breaks translation symmetry, the probe's fluctuations shift the bath between configurations that push it differently, and activity makes t...",
       "whyMissed": "Fresh arXiv preprint in cond-mat.mes-hall (2026-12) before media coverage.",
-      "plainEnglish": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of Kohn--Sham orbitals and Hamiltonians. Our algorithm reduces...",
-      "technical": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of Kohn--Sham orbitals and Hamiltonians. Our algorithm reduces orbital storage by more than a factor of 500 in a hydrogen ...",
+      "plainEnglish": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. When a fixed structure breaks translation symmetry, the probe's fluctuations shift the bath between configurations that push it differently, and activity makes the resulting drag outweigh the random kicks that balance it in equilibrium. The ...",
+      "technical": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. When a fixed structure breaks translation symmetry, the probe's fluctuations shift the bath between configurations that push it differently, and activity makes the resulting drag outweigh the random kicks that balance it in equilibrium. The result is autonomous active cooling: without feedback, the b...",
       "metrics": {
         "impact": "Frontier Quantum & Physics preprint",
         "timeline": "Submitted 2026-12",
@@ -769,17 +769,17 @@
       }
     },
     {
-      "id": "daily-materials-from-ai-agents-for-materials-science-to-agentic-",
+      "id": "daily-materials-thermodynamics-informed-machine-learning-for-ene",
       "featured": false,
       "isDaily": true,
       "category": "materials",
       "categoryLabel": "Materials & Energy",
-      "title": "From AI agents for materials science to agentic materials science: evaluating autonomy, evidence and decision rights",
-      "subtitle": "This review proposes DAC criteria, MAS-6 profiles, and the AME matrix to assess scientific autonomy in materials AI agents. It highlights the limits of architectural complexity and the need for grounded, world-model-enab...",
+      "title": "Thermodynamics-Informed Machine Learning for Energy Materials Discovery",
+      "subtitle": "Machine learning (ML) is transforming materials discovery by enabling rapid prediction of properties that previously required computationally expensive first-principles calculations. Yet most current ML models remain fun...",
       "date": "2027-01",
       "readTime": "3 min",
-      "impactScore": 82,
-      "awarenessScore": 8,
+      "impactScore": 84,
+      "awarenessScore": 9,
       "trl": 4,
       "badge": "Daily Radar",
       "tags": [
@@ -788,16 +788,48 @@
         "OpenAlex"
       ],
       "sourceName": "Digital Discovery",
-      "sourceUrl": "https://pubs.rsc.org/dd/article-pdf/doi/10.1039/d6dd00774k/15288761/d6dd00774k.pdf",
-      "doi": "10.1039/d6dd00774k",
-      "tldr": "This review proposes DAC criteria, MAS-6 profiles, and the AME matrix to assess scientific autonomy in materials AI agents. It highlights the limits of architectural complexity and the need for grounded, world-model-enabled systems.",
+      "sourceUrl": "https://pubs.rsc.org/dd/article-pdf/doi/10.1039/D6DD00555A/15328120/d6dd00555a.pdf",
+      "doi": "10.1039/d6dd00555a",
+      "tldr": "Machine learning (ML) is transforming materials discovery by enabling rapid prediction of properties that previously required computationally expensive first-principles calculations. Yet most current ML models remain fundamentally limited to zero-temperature...",
       "whyMissed": "Newly published (2027-01) in Digital Discovery with only 0 mainstream tech forum mentions so far.",
-      "plainEnglish": "This review proposes DAC criteria, MAS-6 profiles, and the AME matrix to assess scientific autonomy in materials AI agents. It highlights the limits of architectural complexity and the need for grounded, world-model-enabled systems.",
-      "technical": "Indexed via OpenAlex (Digital Discovery). Citations: 0. Abstract excerpt: This review proposes DAC criteria, MAS-6 profiles, and the AME matrix to assess scientific autonomy in materials AI agents. It highlights the limits of architectural complexity and the need for grounded, world-model-enabled systems.",
+      "plainEnglish": "Machine learning (ML) is transforming materials discovery by enabling rapid prediction of properties that previously required computationally expensive first-principles calculations. Yet most current ML models remain fundamentally limited to zero-temperature...",
+      "technical": "Indexed via OpenAlex (Digital Discovery). Citations: 1. Abstract excerpt: Machine learning (ML) is transforming materials discovery by enabling rapid prediction of properties that previously required computationally expensive first-principles calculations. Yet most current ML models remain fundamentally limited to zero-temperature...",
       "metrics": {
         "impact": "Emerging Materials & Energy signal",
         "timeline": "Published 2027-01",
         "bottleneck": "Early preprint / awaiting independent replication"
+      }
+    },
+    {
+      "id": "arxiv-materials-spectra-expert-a-literature-derived-structured-f",
+      "featured": false,
+      "isDaily": true,
+      "category": "materials",
+      "categoryLabel": "Materials & Energy",
+      "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+      "subtitle": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of ...",
+      "date": "2026-12",
+      "readTime": "3 min",
+      "impactScore": 84,
+      "awarenessScore": 10,
+      "trl": 3,
+      "badge": "Fresh arXiv",
+      "tags": [
+        "Materials & Energy",
+        "arXiv",
+        "cond-mat.mtrl-sci"
+      ],
+      "sourceName": "arXiv (cond-mat.mtrl-sci)",
+      "sourceUrl": "http://arxiv.org/abs/2612.41290v1",
+      "doi": "2612.41290v1",
+      "tldr": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-...",
+      "whyMissed": "Fresh arXiv preprint in cond-mat.mtrl-sci (2026-12) before media coverage.",
+      "plainEnglish": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowledge into structured, traceable information. The document inv...",
+      "technical": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowledge into structured, traceable information. The document inventory comprised 7,907 open-access PDFs focused primarily on...",
+      "metrics": {
+        "impact": "Frontier Materials & Energy preprint",
+        "timeline": "Submitted 2026-12",
+        "bottleneck": "Preprint stage, pending peer review"
       }
     },
     {
@@ -865,13 +897,13 @@
       }
     },
     {
-      "id": "arxiv-neuro-a-lumped-element-middle-ear-and-cochlear-model-o",
+      "id": "arxiv-neuro-rethinking-multimodal-assessment-of-anxiety-a-pi",
       "featured": false,
       "isDaily": true,
       "category": "neuro",
       "categoryLabel": "Neuro & Biocomputing",
-      "title": "A Lumped-Element Middle-Ear and Cochlear Model of Middle-Ear Muscle Reflex Dynamics",
-      "subtitle": "The middle-ear muscle reflex (MEMR) contributes to auditory processing and protection, yet its mechanics, dynamics, and impairments remain incompletely understood. To close the gap between MEMR observations and its gener...",
+      "title": "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music",
+      "subtitle": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the tw...",
       "date": "2026-12",
       "readTime": "3 min",
       "impactScore": 84,
@@ -884,12 +916,12 @@
         "q-bio.NC"
       ],
       "sourceName": "arXiv (q-bio.NC)",
-      "sourceUrl": "http://arxiv.org/abs/2612.34580v1",
-      "doi": "2612.34580v1",
-      "tldr": "The middle-ear muscle reflex (MEMR) contributes to auditory processing and protection, yet its mechanics, dynamics, and impairments remain incompletely understood. To close the gap between MEMR observations and its generators, this study presents an integrated computational framework that extends a one-dimensional transmission-line model of the cochlear mechanics and auditory n...",
+      "sourceUrl": "http://arxiv.org/abs/2612.41333v1",
+      "doi": "2612.41333v1",
+      "tldr": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an important question is how to interpret the findings when subjective, behavioural a...",
       "whyMissed": "Fresh arXiv preprint in q-bio.NC (2026-12) before media coverage.",
-      "plainEnglish": "The middle-ear muscle reflex (MEMR) contributes to auditory processing and protection, yet its mechanics, dynamics, and impairments remain incompletely understood. To close the gap between MEMR observations and its generators, this study presents an integrated computational framework that extends a one-dimensional transmission-line model of the cochlear mechanics and auditory nerve with a lumped-element middle-ear model to simulate and investigate MEMR dyn...",
-      "technical": "The middle-ear muscle reflex (MEMR) contributes to auditory processing and protection, yet its mechanics, dynamics, and impairments remain incompletely understood. To close the gap between MEMR observations and its generators, this study presents an integrated computational framework that extends a one-dimensional transmission-line model of the cochlear mechanics and auditory nerve with a lumped-element middle-ear model to simulate and investigate MEMR dynamics. The MEMR-induced change in stapes-cochlear stiffness ...",
+      "plainEnglish": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an important question is how to interpret the findings when subjective, behavioural and physiological measures of the same intervention show different results. Here,...",
+      "technical": "Low-cost, non-invasive auditory interventions such as music listening and binaural beat stimulation have been widely explored for their potential to alleviate state anxiety, and a growing number of studies combine the two. Given that the benefit of adding beats to music is likely to be subtle, an important question is how to interpret the findings when subjective, behavioural and physiological measures of the same intervention show different results. Here, we report an exploratory pilot study ($n=24$, between-subje...",
       "metrics": {
         "impact": "Frontier Neuro & Biocomputing preprint",
         "timeline": "Submitted 2026-12",
@@ -961,13 +993,13 @@
       }
     },
     {
-      "id": "arxiv-metascience-bibliovalor-bibliometric-data-cleaning-analysis-",
+      "id": "arxiv-metascience-at-the-edge-of-medical-understanding-benchmark-f",
       "featured": false,
       "isDaily": true,
       "category": "metascience",
       "categoryLabel": "Meta-Science",
-      "title": "BiblioVALOR: Bibliometric Data Cleaning, Analysis, and Interpretation with Built-In Validation in the Web Browser",
-      "subtitle": "Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used. However, the software that...",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "subtitle": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could...",
       "date": "2026-12",
       "readTime": "3 min",
       "impactScore": 84,
@@ -980,12 +1012,12 @@
         "cs.DL"
       ],
       "sourceName": "arXiv (cs.DL)",
-      "sourceUrl": "http://arxiv.org/abs/2612.34500v1",
-      "doi": "2612.34500v1",
-      "tldr": "Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used. However, the software that produces the maps and rankings rarely reports whether a result would survive a different choice. BiblioVALOR is open-source software, written in JavaScript, th...",
+      "sourceUrl": "http://arxiv.org/abs/2612.41423v1",
+      "doi": "2612.41423v1",
+      "tldr": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of c...",
       "whyMissed": "Fresh arXiv preprint in cs.DL (2026-12) before media coverage.",
-      "plainEnglish": "Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used. However, the software that produces the maps and rankings rarely reports whether a result would survive a different choice. BiblioVALOR is open-source software, written in JavaScript, that runs entirely in the web browser and covers the usual workflow of science map...",
-      "technical": "Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used. However, the software that produces the maps and rankings rarely reports whether a result would survive a different choice. BiblioVALOR is open-source software, written in JavaScript, that runs entirely in the web browser and covers the usual workflow of science mapping: import and merging of Web of Science, Scopus, OpenAlex...",
+      "plainEnglish": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health...",
+      "technical": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Beca...",
       "metrics": {
         "impact": "Frontier Meta-Science preprint",
         "timeline": "Submitted 2026-12",
@@ -993,5 +1025,5 @@
       }
     }
   ],
-  "dailyCount": 17
+  "dailyCount": 18
 }

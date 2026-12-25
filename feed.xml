@@ -4,7 +4,7 @@
     <title>Unseen Frontier: AI &amp; Science Signal Observatory</title>
     <link>https://sahirvhora.github.io/unseen-frontier/</link>
     <description>Daily under-the-radar breakthroughs in AI and Science.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:38:13 +0000</lastBuildDate>
     <item>
       <title>Evo 2 &amp; Pan-Genomic Language Models Decode the &#x27;Dark Matter&#x27; of Non-Coding DNA</title>
       <link>https://sahirvhora.github.io/unseen-frontier/#signal=evo2-pangenomic-grammar</link>
@@ -104,10 +104,10 @@
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
-      <title>Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-atlas-persistent-spatial-memory-for-map-grounded</link>
-      <guid isPermaLink="false">arxiv-ai-atlas-persistent-spatial-memory-for-map-grounded</guid>
-      <description>Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation ...</description>
+      <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-ai-looped-weight-space-programming-llm-written-tran</link>
+      <guid isPermaLink="false">arxiv-ai-looped-weight-space-programming-llm-written-tran</guid>
+      <description>Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights s...</description>
       <category>AI &amp; Interpretability</category>
     </item>
     <item>
@@ -125,10 +125,10 @@
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
-      <title>Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards</title>
-      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-program-search-optimizes-the-evaluator-benchmark</link>
-      <guid isPermaLink="false">arxiv-bio-program-search-optimizes-the-evaluator-benchmark</guid>
-      <description>LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on hel...</description>
+      <title>Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling</title>
+      <link>https://sahirvhora.github.io/unseen-frontier/#signal=arxiv-bio-metalign-on-steroids-scalable-database-construct</link>
+      <guid isPermaLink="false">arxiv-bio-metalign-on-steroids-scalable-database-construct</guid>
+      <description>Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample takes more than an hour. Much of that time goes to stages that run on one core while the rest of the node waits, and the pipeline writes large temporary files on...</description>
       <category>Bio &amp; Genomics</category>
     </item>
     <item>
